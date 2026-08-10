@@ -1,0 +1,18 @@
+# Ambiente virtual
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PDFs originais e artefatos intermediários não versionados
+data/pdfs/
+data/pdf_output/
+data/processed/
+data/relatorios/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
